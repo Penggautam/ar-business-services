@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AR Business Services | Premier Recruitment & Staffing Solutions</title>
+    <meta name="description"
+        content="Connect with top talent and find dream careers with AR Business Services. Specializing in mid-to-high level placements for top MNCs.">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@500;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Header -->
+    <header class="glass-header" id="navbar">
+        <div class="container">
+            <nav class="flex justify-between items-center" style="height: 80px;">
+                <!-- Logo -->
+                <a href="#" class="logo flex items-center gap-2">
+                    <div
+                        style="width: 40px; height: 40px; background: var(--primary-900); color: white; border-radius: 8px; display: flex; align-items: center; justify-content: center; font-weight: 800; font-family: 'Outfit';">
+                        AR</div>
+                    <span
+                        style="font-family: 'Outfit'; font-weight: 700; font-size: 1.25rem; color: var(--primary-900);">Business
+                        Services</span>
+                </a>
+
+                <!-- Desktop Nav -->
+                <div class="hidden md:flex gap-8 items-center" id="nav-links">
+                    <a href="#home" class="nav-link">Home</a>
+                    <a href="#services" class="nav-link">Services</a>
+                    <a href="#jobs" class="nav-link">Find Jobs</a>
+                    <a href="#about" class="nav-link">About Us</a>
+                    <a href="#contact" class="btn btn-primary">Contact Us</a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <button class="md:hidden text-primary" style="font-size: 1.5rem; background: none; border: none;"
+                    id="mobile-menu-btn">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </nav>
+        </div>
+        <!-- Mobile Menu (Hidden by default) -->
+        <div id="mobile-menu" style="display: none; background: white; padding: 1rem; border-top: 1px solid #eee;">
+            <div class="flex flex-col gap-4">
+                <a href="#home" class="nav-link">Home</a>
+                <a href="#services" class="nav-link">Services</a>
+                <a href="#jobs" class="nav-link">Find Jobs</a>
+                <a href="#about" class="nav-link">About Us</a>
+                <a href="#contact" class="btn btn-primary text-center">Contact Us</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container grid md:grid-cols-2 gap-16 items-center hero-content">
+            <!-- Text Content -->
+            <div style="animation: fadeInUp 0.8s ease-out;">
+                <span class="hero-tag">🚀 Connecting Talent with Opportunity</span>
+                <h1 style="font-size: 3.5rem; margin-bottom: 1.5rem; color: var(--primary-900);">
+                    Specialized Recruitment for Top MNCs
+                </h1>
+                <p style="font-size: 1.25rem; color: var(--neutral-600); margin-bottom: 2.5rem; max-width: 500px;">
+                    We focus on mid-to-high level placements, connecting exceptional professionals with industry-leading
+                    organizations.
+                </p>
+                <div class="flex gap-4">
+                    <a href="#jobs" class="btn btn-primary">Browse Roles</a>
+                    <a href="#contact" class="btn btn-outline"
+                        style="border-color: var(--primary-900); color: var(--primary-900);">Hire Talent</a>
+                </div>
+
+                <div class="flex gap-8 mt-12">
+                    <div>
+                        <h4 style="font-size: 2rem; color: var(--accent-500);">Premium</h4>
+                        <p class="text-sm text-neutral-600">Talent Pool</p>
+                    </div>
+                    <div>
+                        <h4 style="font-size: 2rem; color: var(--accent-500);">Top Tier</h4>
+                        <p class="text-sm text-neutral-600">MNC Clients</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Hero Image/Graphic -->
+            <div class="hero-image relative" style="animation: fadeInRight 1s ease-out;">
+                <div style="position: relative;">
+                    <img src="https://images.unsplash.com/photo-1556761175-5973dc0f32e7?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                        alt="Professional Boardroom Meeting"
+                        style="border-radius: 20px; box-shadow: var(--shadow-lg); width: 100%; aspect-ratio: 4/3; object-fit: cover;">
+
+                    <!-- Floating Badge -->
+                    <div
+                        style="position: absolute; bottom: -20px; left: -20px; background: white; padding: 1.5rem; border-radius: 12px; box-shadow: var(--shadow-lg); display: flex; align-items: center; gap: 1rem;">
+                        <div
+                            style="background: #dcfce7; width: 40px; height: 40px; border-radius: 50%; display: flex; align-items: center; justify-content: center; color: #166534;">
+                            <i class="fa-solid fa-chart-line"></i>
+                        </div>
+                        <div>
+                            <p style="font-weight: 700; color: var(--primary-900);">High-Level Placements</p>
+                            <p style="font-size: 0.875rem; color: var(--neutral-600);">Executive Search</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="section-padding">
+        <div class="container">
+            <div class="text-center mb-16">
+                <span class="text-accent" style="font-weight: 600; letter-spacing: 1px; text-transform: uppercase;">Our
+                    Expertise</span>
+                <h2 style="font-size: 2.5rem; margin-top: 0.5rem;">Strategic Staffing Solutions</h2>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-12">
+                <!-- Service 1 -->
+                <div class="card">
+                    <div class="service-icon">
+                        <i class="fa-solid fa-magnifying-glass-chart"></i>
+                    </div>
+                    <h3>Mid-High Level Search</h3>
+                    <p style="margin-top: 1rem; color: var(--neutral-600);">
+                        Specialized recruitment for management and senior technical roles. We understand the nuances of
+                        leadership hiring.
+                    </p>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="card">
+                    <div class="service-icon">
+                        <i class="fa-regular fa-building"></i>
+                    </div>
+                    <h3>MNC Partnerships</h3>
+                    <p style="margin-top: 1rem; color: var(--neutral-600);">
+                        Trusted by multinational corporations to source top-tier talent that aligns with global
+                        standards and culture.
+                    </p>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="card">
+                    <div class="service-icon">
+                        <i class="fa-solid fa-user-check"></i>
+                    </div>
+                    <h3>Curated Talent</h3>
+                    <p style="margin-top: 1rem; color: var(--neutral-600);">
+                        Rigorous screening processes to ensure every candidate is not just skilled, but a perfect fit
+                        for your organization.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Jobs Section -->
+    <section id="jobs" class="section-padding" style="background-color: var(--neutral-100);">
+        <div class="container">
+            <div class="flex justify-between items-end mb-12">
+                <div>
+                    <h2 style="font-size: 2.5rem;">Current Openings</h2>
+                    <p class="text-neutral-600 mt-2">Exciting opportunities with leading Global MNCs.</p>
+                </div>
+                <!-- <a href="#" class="btn btn-outline text-primary" style="border-color: var(--primary-900);">View All Jobs</a> -->
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-6">
+                <!-- Job Card 1 -->
+                <div class="card job-card flex justify-between items-start">
+                    <div>
+                        <h4 style="font-size: 1.25rem;">Senior Software Architect</h4>
+                        <p class="text-neutral-600 mb-2">Leading Tech MNC • Gurgaon/Hybrid</p>
+                        <div class="flex gap-2 mt-4">
+                            <span class="job-tag">Full Time</span>
+                            <span class="job-tag">Leadership</span>
+                            <span class="job-tag">Best in Industry</span>
+                        </div>
+                    </div>
+                    <button class="btn btn-primary" style="padding: 0.5rem 1rem; font-size: 0.875rem;">Apply</button>
+                </div>
+
+                <!-- Job Card 2 -->
+                <div class="card job-card flex justify-between items-start">
+                    <div>
+                        <h4 style="font-size: 1.25rem;">Product Marketing Manager</h4>
+                        <p class="text-neutral-600 mb-2">Global FMCG Giant • Mumbai</p>
+                        <div class="flex gap-2 mt-4">
+                            <span class="job-tag">Full Time</span>
+                            <span class="job-tag">On-site</span>
+                            <span class="job-tag">20L+ PA</span>
+                        </div>
+                    </div>
+                    <button class="btn btn-primary" style="padding: 0.5rem 1rem; font-size: 0.875rem;">Apply</button>
+                </div>
+
+                <!-- Job Card 3 -->
+                <div class="card job-card flex justify-between items-start">
+                    <div>
+                        <h4 style="font-size: 1.25rem;">VP of Human Resources</h4>
+                        <p class="text-neutral-600 mb-2">FinTech Unicorn • Bangalore</p>
+                        <div class="flex gap-2 mt-4">
+                            <span class="job-tag">Executive</span>
+                            <span class="job-tag">Strategy</span>
+                            <span class="job-tag">Management</span>
+                        </div>
+                    </div>
+                    <button class="btn btn-primary" style="padding: 0.5rem 1rem; font-size: 0.875rem;">Apply</button>
+                </div>
+
+                <!-- Job Card 4 -->
+                <div class="card job-card flex justify-between items-start">
+                    <div>
+                        <h4 style="font-size: 1.25rem;">Finance Controller</h4>
+                        <p class="text-neutral-600 mb-2">Infrastructure Major • Delhi NCR</p>
+                        <div class="flex gap-2 mt-4">
+                            <span class="job-tag">Full Time</span>
+                            <span class="job-tag">Senior Level</span>
+                            <span class="job-tag">Competitive</span>
+                        </div>
+                    </div>
+                    <button class="btn btn-primary" style="padding: 0.5rem 1rem; font-size: 0.875rem;">Apply</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="section-padding" style="background: var(--primary-900); color: white; text-align: center;">
+        <div class="container">
+            <h2 style="color: white; font-size: 2.5rem; margin-bottom: 1.5rem;">Looking for Leadership Talent?</h2>
+            <p
+                style="font-size: 1.25rem; color: var(--neutral-200); margin-bottom: 2.5rem; max-width: 700px; margin-left: auto; margin-right: auto;">
+                We specialize in closing critical mid-to-high level mandates for the world's best companies.
+            </p>
+            <a href="#contact" class="btn btn-accent" style="padding: 1rem 2.5rem; font-size: 1.125rem;">Connect With
+                Us</a>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section id="about" class="section-padding">
+        <div class="container grid md:grid-cols-2 gap-12 items-center">
+            <div class="order-2 md:order-1">
+                <img src="https://images.unsplash.com/photo-1573164713988-8665fc963095?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                    alt="Corporate Office" style="border-radius: 20px; box-shadow: var(--shadow-lg);">
+            </div>
+            <div class="order-1 md:order-2">
+                <span class="text-accent"
+                    style="font-weight: 600; letter-spacing: 1px; text-transform: uppercase;">About Us</span>
+                <h2 style="font-size: 2.5rem; margin-top: 0.5rem; margin-bottom: 1.5rem;">Excellence Since 2025</h2>
+                <p style="color: var(--neutral-600); margin-bottom: 1rem;">
+                    <strong>Founded by Renu Jain in 2025</strong>, AR Business Services was established with a clear
+                    mission: to bring a higher standard of professionalism and precision to the recruitment industry.
+                </p>
+                <p style="color: var(--neutral-600); margin-bottom: 2rem;">
+                    Headquartered in Gurgaon, we are a boutique agency focused exclusively on serving Top MNCs and
+                    helping mid-to-high level professionals find their next career milestone. Our approach is personal,
+                    discreet, and highly effective.
+                </p>
+
+                <ul class="flex flex-col gap-4">
+                    <li class="flex items-center gap-3">
+                        <i class="fa-solid fa-check-circle text-accent"></i>
+                        <span style="font-weight: 500;">Focus on Mid-High Level Positions</span>
+                    </li>
+                    <li class="flex items-center gap-3">
+                        <i class="fa-solid fa-check-circle text-accent"></i>
+                        <span style="font-weight: 500;">Exclusive MNC Client Network</span>
+                    </li>
+                    <li class="flex items-center gap-3">
+                        <i class="fa-solid fa-check-circle text-accent"></i>
+                        <span style="font-weight: 500;">Personalized Career Consulting</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section-padding" style="background-color: var(--neutral-50);">
+        <div class="container">
+            <div class="grid md:grid-cols-2 gap-12">
+                <div>
+                    <h2 style="font-size: 2.5rem; margin-bottom: 1rem;">Get in Touch</h2>
+                    <p class="text-neutral-600 mb-8">
+                        Ready to make your next big career move or hire a key leader? Visit our Gurgaon office or drop
+                        us an email.
+                    </p>
+
+                    <div class="flex flex-col gap-6">
+                        <div class="flex items-start gap-4">
+                            <div
+                                style="width: 50px; height: 50px; background: white; border-radius: 50%; display: flex; align-items: center; justify-content: center; box-shadow: var(--shadow-sm); color: var(--accent-500); font-size: 1.25rem;">
+                                <i class="fa-solid fa-location-dot"></i>
+                            </div>
+                            <div>
+                                <h4 style="font-size: 1.1rem;">Gurgaon Office</h4>
+                                <p class="text-neutral-600">887/5 Patel Nagar<br>Gurgaon, Haryana</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-4">
+                            <div
+                                style="width: 50px; height: 50px; background: white; border-radius: 50%; display: flex; align-items: center; justify-content: center; box-shadow: var(--shadow-sm); color: var(--accent-500); font-size: 1.25rem;">
+                                <i class="fa-solid fa-envelope"></i>
+                            </div>
+                            <div>
+                                <h4 style="font-size: 1.1rem;">Email Us</h4>
+                                <p class="text-neutral-600"><a href="mailto:arbiz@gmail.com">arbiz@gmail.com</a></p>
+                            </div>
+                        </div>
+
+
+                    </div>
+                </div>
+
+                <!-- Contact Form -->
+                <div class="card">
+                    <form action="#" method="POST" id="contact-form">
+                        <div class="grid gap-4">
+                            <div class="grid md:grid-cols-2 gap-4">
+                                <div class="flex flex-col gap-2">
+                                    <label for="name" style="font-weight: 500; font-size: 0.9rem;">Full Name</label>
+                                    <input type="text" id="name" placeholder="Name"
+                                        style="padding: 0.75rem; border: 1px solid var(--neutral-200); border-radius: var(--radius-md);">
+                                </div>
+                                <div class="flex flex-col gap-2">
+                                    <label for="email" style="font-weight: 500; font-size: 0.9rem;">Email
+                                        Address</label>
+                                    <input type="email" id="email" placeholder="Email"
+                                        style="padding: 0.75rem; border: 1px solid var(--neutral-200); border-radius: var(--radius-md);">
+                                </div>
+                            </div>
+
+                            <div class="flex flex-col gap-2">
+                                <label for="subject" style="font-weight: 500; font-size: 0.9rem;">Subject</label>
+                                <select id="subject"
+                                    style="padding: 0.75rem; border: 1px solid var(--neutral-200); border-radius: var(--radius-md); background: white;">
+                                    <option>Applying for a Job</option>
+                                    <option>Hiring Request</option>
+                                    <option>Other Inquiry</option>
+                                </select>
+                            </div>
+
+                            <div class="flex flex-col gap-2">
+                                <label for="message" style="font-weight: 500; font-size: 0.9rem;">Message</label>
+                                <textarea id="message" rows="4" placeholder="Your message..."
+                                    style="padding: 0.75rem; border: 1px solid var(--neutral-200); border-radius: var(--radius-md);"></textarea>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary w-full"
+                                style="width: 100%; margin-top: 1rem;">Send Message</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="grid md:grid-cols-4 gap-8 mb-12">
+                <div class="md:col-span-1">
+                    <div class="logo flex items-center gap-2 mb-4">
+                        <div
+                            style="width: 32px; height: 32px; background: white; color: var(--primary-900); border-radius: 6px; display: flex; align-items: center; justify-content: center; font-weight: 800; font-family: 'Outfit';">
+                            AR</div>
+                        <span
+                            style="font-family: 'Outfit'; font-weight: 700; font-size: 1.25rem; color: white;">Business
+                            Services</span>
+                    </div>
+                    <p style="color: var(--neutral-600); font-size: 0.9rem; line-height: 1.6;">
+                        Founded by Renu Jain.<br>
+                        Connecting top talent with leading MNCs since 2025.
+                    </p>
+                </div>
+
+                <div>
+                    <h4 style="color: white; margin-bottom: 1.5rem;">Quick Links</h4>
+                    <ul class="flex flex-col gap-2">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#jobs">Careers</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 style="color: white; margin-bottom: 1.5rem;">Services</h4>
+                    <ul class="flex flex-col gap-2">
+                        <li><a href="#">Executive Search</a></li>
+                        <li><a href="#">MNC Placements</a></li>
+                        <li><a href="#">Senior Leadership</a></li>
+                        <li><a href="#">HR Consulting</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 style="color: white; margin-bottom: 1.5rem;">Contact</h4>
+                    <p style="font-size: 0.9rem; margin-bottom: 0.5rem; color: var(--neutral-400);">
+                        887/5 Patel Nagar<br>Gurgaon, Haryana
+                    </p>
+                    <a href="mailto:arbiz@gmail.com"
+                        style="font-size: 0.9rem; color: var(--accent-500);">arbiz@gmail.com</a>
+                </div>
+            </div>
+
+            <div
+                style="border-top: 1px solid rgba(255,255,255,0.1); padding-top: 2rem; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 1rem; font-size: 0.875rem; color: var(--neutral-600);">
+                <p>&copy; 2025 AR Business Services. All rights reserved.</p>
+                <div class="flex gap-6">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
